@@ -1,0 +1,11 @@
+#Ejercicio 12 Escribir un programa que pregunte por una muestra de números, separados por comas, 
+# los guarde en una lista y muestre por pantalla su media y desviación típica.
+import math
+datos = input("Introduce los números separados por comas: ")
+if "," not in datos: print("Porfavor coloque las comas")
+numeros = [float(x) for x in datos.split(",")]
+media = sum(numeros) / len(numeros)
+suma_cuadrados = sum((x - media) ** 2 for x in numeros)
+desviacion = math.sqrt(suma_cuadrados / len(numeros))
+print(f"\nLa media es: {media:.2f}")
+print(f"La desviación típica es: {desviacion:.2f}")

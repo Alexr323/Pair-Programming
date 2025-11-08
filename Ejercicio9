@@ -1,0 +1,7 @@
+#Ejercicio 9 Escribir un programa que pida al usuario una palabra y muestre por pantalla el 
+# número de veces que contiene cada vocal.
+palabra = input("Escribe una palabra: ").lower()
+vocales = "aeiou"
+for vocal in vocales:
+    cantidad = palabra.count(vocal)
+    print(f"La vocal '{vocal}' aparece {cantidad} veces.")
